@@ -41,7 +41,7 @@ Lo pidió Carla (Maw Soluciones) por WhatsApp:
 | Facebook | https://www.facebook.com/profile.php?id=61595077393536 |
 | Instagram | https://www.instagram.com/parrillajac/ (@parrillajac) |
 | Ubicación (Maps) | Ficha nueva de Grill House Jac: https://share.google/hSqN2FAPnpTB72JM1 (la vieja, "La Tanga de Luiggi", era https://maps.app.goo.gl/CGaBcqYQiGLLJz7Q6) — coordenadas 19.4766019, -99.084934 |
-| Dirección | Puerto San José del Cabo 58, Col. Casas Alemán, Gustavo A. Madero, 07580, CDMX |
+| Dirección | Puerto San José del Cabo esq. Puerto Tampico, Col. Casas Alemán, Gustavo A. Madero, 07580, CDMX (corregida el 25 nov 2026; con "58" Google la confundía con la Cda. San José del Cabo) |
 | Teléfono / WhatsApp | **Pendiente** |
 | Horario | **Pendiente** |
 | TikTok | https://www.tiktok.com/@parrillajac (@parrillajac) |

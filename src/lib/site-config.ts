@@ -21,12 +21,12 @@ export const SITE = {
   ],
   cuisine: ["Parrilla", "Cortes de carne", "Steakhouse", "Barbecue texano"],
 
-  street: "Puerto San José del Cabo 58",
+  street: "Puerto San José del Cabo esq. Puerto Tampico",
   neighborhood: "Casas Alemán",
   borough: "Gustavo A. Madero",
   postalCode: "07580",
   /** Address as printed on the site. */
-  address: "Puerto San José del Cabo 58, Col. Casas Alemán, Gustavo A. Madero, 07580",
+  address: "Puerto San José del Cabo esq. Puerto Tampico, Col. Casas Alemán, Gustavo A. Madero, 07580",
   locality: "Ciudad de México",
   region: "CDMX",
   country: "MX",
