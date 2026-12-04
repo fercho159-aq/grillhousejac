@@ -42,8 +42,9 @@ function buildMenu() {
     ["Papa especial", "", 170],
   ]);
   category("sopas", "Sopas", null, [
-    ["Sopa de tortilla", "350 g", 45, "Con chicharrón, queso panela, crema, aguacate y juliana de tortilla."],
-    ["Frijoles charros", "350 g", 45, "Con tocino, salchicha, chicharrón y longaniza."],
+    ["Sopa de tortilla", "350 g", 75, "Con chicharrón, queso panela, crema, aguacate y juliana de tortilla."],
+    ["Frijoles charros", "350 g", 60, "Con tocino, salchicha, chicharrón y longaniza."],
+    ["Jugo en su carne", "", 175],
   ]);
   category("cortes", "Cortes", null, [
     ["Aguja norteña a la parrilla", "400 g", 218],
@@ -73,8 +74,11 @@ function buildMenu() {
     ["Taco queso carne", "110 g", 48],
     ["Taco de chistorra", "1 pza - 80 g", 40],
     ["Taco de salchichón sinaloense", "1 pza - 80 g", 40],
-    ["Queso extra", "", 15, "Agrégalo a cualquier taco por $15 más.", 14],
+    ["Queso extra", "", 15, "Agrégalo a cualquier taco por $15 más.", 17],
     ["Taco de costilla", "", 80, "", 13],
+    ["Taco de chorizo argentino", "1 pza - 80 g", 48, "", 14],
+    ["Choripán", "", 70, "", 15],
+    ["Gringa de sirloin", "", 55, "", 16],
   ], { note: L("Con queso extra +$15") });
   category("costras", "Costras", null, [
     ["Costra de queso con arrachera marinada", "80 g", 68],
@@ -96,7 +100,7 @@ function buildMenu() {
     ["Hamburguesa de arrachera", "1 pza - 110 g", [["Sola", 120], ["Con papas", 155]]],
   ]);
   category("snacks", "Snacks", null, [
-    ["Alitas", "500 g", [["Solas", 70], ["Con papas", 105]]],
+    ["Alitas", "500 g", [["Solas", 70], ["Con papas", 110]]],
     ["Boneless", "250 g", [["Solos", 88], ["Con papas", 125]]],
     ["Dedos de queso (5 pzas)", "150 g", [["Solos", 88], ["Con papas", 125]]],
     ["Costillas", "", [["Orden", 90], ["Con papas", 125]]],
@@ -105,10 +109,11 @@ function buildMenu() {
     ["Charola Grill House Jac", "1 kg", 580, "Chorizo argentino, pork belly, arrachera, sirloin, chistorra y salchichón."],
     ["Pork belly", "1 kg", 580],
     ["Chicharrón de rib eye", "350 g", 279],
-    ["Molcajete mar y tierra", "", 348],
-    ["Molcajete tierra", "", 328],
+    ["Molcajete mar y tierra", "", 520],
+    ["Molcajete tierra", "", 480],
     ["Molcajete pork belly", "", 480],
     ["Costilla", "", [["1/2 kg", 300], ["1 kg", 580]]],
+    ["Tuétano con sirloin", "", 130],
   ]);
   const bebidas = category("bebidas", "Bebidas", null, []);
   category("refrescos", "Refrescos", bebidas, [

@@ -162,7 +162,39 @@ const MENU_PATCHES: { key: string; queries: () => Query[] }[] = [
     key: "menu-patch-2026-10-30-papa",
     queries: () => [addSeedItem("cat-entradas-item-10")], // Papa especial $170
   },
+  {
+    key: "menu-patch-2026-12-03-precios",
+    queries: () => [
+      setPrice("cat-snacks-item-1", "110", "con papas"), // Alitas con papas $105 → $110
+      setPrice("cat-sopas-item-1", "75"), // Sopa de tortilla $45 → $75
+      setPrice("cat-sopas-item-2", "60"), // Frijoles charros $45 → $60
+      setPrice("cat-para-compartir-item-4", "520"), // Molcajete mar y tierra $348 → $520
+      setPrice("cat-para-compartir-item-5", "480"), // Molcajete tierra $328 → $480
+      addSeedItem("cat-sopas-item-3"), // Jugo en su carne $175
+      // New tacos go before "Queso extra", which stays last.
+      { text: `UPDATE menu_items SET sort_order = 17 WHERE id = 'cat-tacos-item-14' AND sort_order = 14` },
+      addSeedItem("cat-tacos-item-16"), // Taco de chorizo argentino $48
+      addSeedItem("cat-tacos-item-17"), // Choripán $70
+      addSeedItem("cat-tacos-item-18"), // Gringa de sirloin $55
+      addSeedItem("cat-para-compartir-item-8"), // Tuétano con sirloin $130
+    ],
+  },
 ];
+
+/**
+ * Sets the price of one dish. With `label`, only the price with that label changes
+ * (e.g. "con papas"); without it, the dish's first price.
+ */
+function setPrice(id: string, price: string, label?: string): Query {
+  return {
+    text: `UPDATE menu_items SET data = jsonb_set(data, '{prices}', (
+             SELECT jsonb_agg(CASE WHEN ($3::text IS NULL AND n = 1) OR lower(p->'label'->>'es') = lower($3::text)
+                                   THEN jsonb_set(p, '{price}', to_jsonb($2::text)) ELSE p END ORDER BY n)
+             FROM jsonb_array_elements(data->'prices') WITH ORDINALITY AS t(p, n)))
+           WHERE id = $1 AND jsonb_array_length(data->'prices') > 0`,
+    params: [id, price, label ?? null],
+  };
+}
 
 /** Inserts one dish exactly as defined in seed.ts, if its category exists and it isn't there yet. */
 function addSeedItem(id: string): Query {
